@@ -1,9 +1,10 @@
 # Create Table
 In diesem Skript wird die Datenbank nach Vorlage des ERM in der richtigen Reihenfolge erstellt. 
 ## ERM
-Folgendes ERM ist Grundlage der MariaDB.
- 
+Folgendes ERM ist Grundlage der MariaDB:  
 
+![ERM Fluggesellschaften](https://github.com/Doenerwurscht/Testrepos/blob/main/1.2%20Fluggesellschaften.png)
+ 
 ## Ebene 1
 
 Im ersten Abschnitt werden alle Entitätstypen erstellt die keine _zu-1-Beziehung_ zu einem anderen Entitätstyp haben.  
