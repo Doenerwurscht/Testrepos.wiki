@@ -1,5 +1,8 @@
 # Create Table
 In diesem Skript wird die Datenbank nach Vorlage des ERM in der richtigen Reihenfolge erstellt. 
+## ERM
+Folgendes ERM ist Grundlage der MariaDB.
+ 
 
 ## Ebene 1
 
